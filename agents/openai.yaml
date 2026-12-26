@@ -1,0 +1,4 @@
+interface:
+  display_name: "商机预审智能体"
+  short_description: "根据拜访纪要生成客户进程记录，核查商机五要素并起草跟进问题"
+  default_prompt: "请用 $p2-review 预审我提供的拜访纪要，生成客户进程记录和可打印的商机预审表，列出待核实事项与下一步追问。"
