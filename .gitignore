@@ -1,0 +1,26 @@
+# Customer materials and generated reports
+/inputs/
+/outputs/
+/reports/
+/work/
+*.html
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.json
+*.csv
+*.zip
+
+# Local credentials and environment
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
